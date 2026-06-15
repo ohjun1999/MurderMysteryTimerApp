@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SVG: murder_mystery_app_icon.svg (viewBox 0 0 680 340, icon area at 190,20 300x300)
+  Translated by (-190, -20) → 300×300 viewport
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Clock face outer  cx=150 cy=135 r=95 -->
+    <path
+        android:pathData="M55,135 A95,95 0 1,0 245,135 A95,95 0 1,0 55,135 Z"
+        android:fillColor="#16213e"
+        android:strokeColor="#e94560"
+        android:strokeWidth="3"/>
+
+    <!-- Clock face inner  cx=150 cy=135 r=85 -->
+    <path
+        android:pathData="M65,135 A85,85 0 1,0 235,135 A85,85 0 1,0 65,135 Z"
+        android:fillColor="#0f3460"
+        android:strokeColor="#e94560"
+        android:strokeWidth="1"/>
+
+    <!-- Tick marks -->
+    <path android:pathData="M150,58 L150,70"   android:strokeColor="#e94560" android:strokeWidth="3" android:strokeLineCap="round"/>
+    <path android:pathData="M150,200 L150,212" android:strokeColor="#e94560" android:strokeWidth="3" android:strokeLineCap="round"/>
+    <path android:pathData="M63,135 L75,135"   android:strokeColor="#e94560" android:strokeWidth="3" android:strokeLineCap="round"/>
+    <path android:pathData="M225,135 L237,135" android:strokeColor="#e94560" android:strokeWidth="3" android:strokeLineCap="round"/>
+
+    <!-- Hour hand -->
+    <path android:pathData="M150,135 L150,83" android:strokeColor="#ffffff" android:strokeWidth="5" android:strokeLineCap="round"/>
+    <!-- Minute hand -->
+    <path android:pathData="M150,135 L185,110" android:strokeColor="#ffffff" android:strokeWidth="3" android:strokeLineCap="round"/>
+
+    <!-- Center dot  cx=150 cy=135 r=6 -->
+    <path
+        android:pathData="M144,135 A6,6 0 1,0 156,135 A6,6 0 1,0 144,135 Z"
+        android:fillColor="#e94560"/>
+
+    <!-- Magnifier lens ring  cx=185 cy=175 r=38 -->
+    <path
+        android:pathData="M147,175 A38,38 0 1,0 223,175 A38,38 0 1,0 147,175 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#c8a96e"
+        android:strokeWidth="7"/>
+
+    <!-- Magnifier lens tint  cx=185 cy=175 r=31  opacity=0.55 → alpha=8C -->
+    <path
+        android:pathData="M154,175 A31,31 0 1,0 216,175 A31,31 0 1,0 154,175 Z"
+        android:fillColor="#8C1a1a2e"/>
+
+    <!-- Magnifier handle -->
+    <path android:pathData="M213,202 L235,225" android:strokeColor="#c8a96e" android:strokeWidth="9" android:strokeLineCap="round"/>
+
+</vector>
